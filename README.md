@@ -1,2 +1,3 @@
-# micro-monitoring-tool-yzhs
+# Micro Monitoring Tool Yzhs
+
 A repository to test GitHub automation for issue management.
